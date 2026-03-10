@@ -63,4 +63,7 @@ backend.add(import('@backstage/plugin-kubernetes-backend'));
 backend.add(import('@backstage/plugin-notifications-backend'));
 backend.add(import('@backstage/plugin-signals-backend'));
 
+// ai-template-assistant plugin
+backend.add(import('@internal/plugin-ai-template-assistant-backend'));
+
 backend.start();

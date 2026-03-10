@@ -111,3 +111,14 @@ kubernetes:
 permission:
   # setting this to `false` will disable permissions
   enabled: true
+
+# AI Template Assistant configuration
+aiTemplateAssistant:
+  llm:
+    provider: openai
+    model: gpt-4o-mini
+    apiKey: ${OPENAI_API_KEY}
+    # For local development with Ollama, use:
+    # provider: ollama
+    # model: llama3.1:8b
+    # baseUrl: http://localhost:11434/v1
